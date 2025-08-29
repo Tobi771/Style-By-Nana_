@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Style By Nana_</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <script
+      src="https://kit.fontawesome.com/bf1e3f93af.js"
+      crossorigin="anonymous"
+    ></script>
+     <link rel="shortcut icon" href="./img/logo_white.png" type="image/x-icon">
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <div class="container nav-container">
+         <a class="vot" href="index.html">
+        <div class="logo">
+          <img
+            src="https://img.icons8.com/ios/40/000000/sewing-machine.png"
+            alt="Logo"
+          />
+          <div class="head">
+            <h2>Style By Nana_</h2>
+            <p>Elegance and Individuality</p>
+          </div>
+        </div>
+</a>
+        <!-- Menu Toggle (Checkbox Hack) -->
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="work.html">Our Works</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+          </ul>
+
+          <!-- Social Icons -->
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="overlay">
+        <h1>Elegance Tailored<br />Just for You.</h1>
+
+        <div class="divider">
+          <div class="line"></div>
+        </div>
+
+        <p>
+          Discover the epitome of <em>elegance</em> and
+          <em>individuality</em> at All Fit Atelier, where bespoke tailoring
+          meets craftsmanship.
+        </p>
+
+        <div class="buttons">
+          <a href="contact.html" class="btn primary">
+            <i class="fa-solid fa-phone"></i> Call Us</a
+          >
+          <a href="#main-cat" class="btn secondary">Categories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- /////////////////////////////// -->
+    <div class="about-section">
+      <div class="main-cov">
+        <!-- Images -->
+        <div class="about-images">
+          <img
+            src="./img/667415e68288a374283689e8_optimized_1062 (1).webp"
+            alt="Back Image"
+            class="back-img"
+          />
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <small>01 ABOUT US</small>
+          <h2>Your Fit, Your Style,<br />Our Expertise.</h2>
+          <p>
+            Welcome to Style by Nana — where style meets elegance. Each piece is
+            thoughtfully crafted to help you look and feel your best, with a
+            touch of class in every stitch. From timeless designs to bold
+            statements, we create outfits that express confidence, beauty, and
+            individuality because you deserve to stand out
+          </p>
+          <ul>
+            <li>Unparalleled customer service</li>
+            <li>Exceptional craftsmanship</li>
+          </ul>
+          <p>
+            When you choose us, you're not just getting a piece of clothing;
+            you're investing in a work of art. We take pride in our personalized
+            approach, offering consultations to understand your needs and
+            preferences.
+          </p>
+          <a href="about.html" class="btn">More About Us</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 
+    ///////////////////////////////////////////// -->
+    <div class="heading">
+      <span class="sub-text">OUR SERVICES</span>
+      <h2>Tailored Perfection for Every Occasion</h2>
+    </div>
+
+    <div class="slider">
+      <div class="slides" id="slides">
+        <!-- Original 5 images -->
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5a30658888857905f415_optimized_1091_c909x1166-67x194.webp"
+            />
+            <div class="service-info">
+              <h3>Leather</h3>
+              <p>Hand cleaning</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5a8b658888857905f556_optimized_935_c813x1217-35x183.webp"
+            />
+            <div class="service-info">
+              <h3>Repairs</h3>
+              <p>Same-day repair</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5ae3a192948ef0285990_optimized_931_c931x1394-0x0.webp"
+            />
+            <div class="service-info">
+              <h3>Custom</h3>
+              <p>Clothing</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5b3fa192948ef0285aac_optimized_930_c930x1395-0x0.webp"
+            />
+            <div class="service-info">
+              <h3>Alterations</h3>
+              <p>Perfect fit</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5bc46bf8a5d3e5330dbf_optimized_930_c930x1395-0x0.webp"
+            />
+            <div class="service-info">
+              <h3>Embroidery</h3>
+              <p>Custom designs</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicate 5 images for looping -->
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5c1426542a9071f3983c_optimized_2560.webp"
+            />
+            <div class="service-info">
+              <h3>Leather</h3>
+              <p>Hand cleaning</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5a8b658888857905f556_optimized_935_c813x1217-35x183.webp"
+            />
+            <div class="service-info">
+              <h3>Repairs</h3>
+              <p>Same-day repair</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5a30658888857905f415_optimized_1091_c909x1166-67x194.webp"
+            />
+            <div class="service-info">
+              <h3>Custom</h3>
+              <p>Clothing</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="./img/669f5a8b658888857905f556_optimized_935_c813x1217-35x183.webp"
+            />
+            <div class="service-info">
+              <h3>Alterations</h3>
+              <p>Perfect fit</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="service-card">
+            <img
+              src="https://via.placeholder.com/300x200/ffcc66/fff?text=Embroidery"
+            />
+            <div class="service-info">
+              <h3>Embroidery</h3>
+              <p>Custom designs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <div class="nav-btn" id="prev">&#10094;</div>
+        <div class="nav-btn" id="next">&#10095;</div>
+      </div>
+    </div>
+
+    <!-- Heading Section end -->
+
+    <!-- Stats Section -->
+    <section class="container stats">
+      <div class="stat">
+        <div class="icon"><i class="fa-solid fa-pen"></i></div>
+        <div>
+          <div class="num">150 +</div>
+          <small>Clients</small>
+        </div>
+      </div>
+      <div class="stat">
+        <div class="icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <div>
+          <div class="num">500 +</div>
+          <small>Alterations made</small>
+        </div>
+      </div>
+      <div class="stat">
+        <div class="icon"><i class="fa-solid fa-scissors"></i></div>
+        <div>
+          <div class="num">10</div>
+          <small>Skillful tailors</small>
+        </div>
+      </div>
+      <div class="stat">
+        <div class="icon"><i class="fa-solid fa-shirt"></i></div>
+        <div>
+          <div class="num">150 +</div>
+          <small>Clothes on sale</small>
+        </div>
+      </div>
+    </section>
+<!-- /////////////////////////// -->
+ <div class="main-b">
+   <div class="process-section">
+    <!-- Left Box -->
+    <div class="process-left">
+      <span>03 Our Process</span>
+      <h2>Bespoke Tailoring.</h2>
+      <p>
+        Experience the luxury and precision of custom tailoring with Nana_. From the first consultation to the final delivery, our process is designed to provide you with exceptional service.
+      </p>
+      <strong>Book Your Appointment Now!</strong>
+    </div>
+
+    <!-- Right Content -->
+    <div class="process-right">
+      <h3>Step 1: Personalized Consultation</h3>
+      <p>Your journey begins with a personalized consultation where we discuss your style preferences, fabric choices, and specific needs. Whether you have a clear idea or need expert advice, we’re there for you.</p>
+
+      <h3>Step 2: Precise Measurement and Fitting</h3>
+      <p>Accuracy is key to a perfect fit. We take detailed measurements and create a preliminary version of your garment for a fitting session. During the fitting, we make any necessary adjustments to ensure the garment.</p>
+
+      <h3>Step 3: Final Touches and Delivery</h3>
+      <p>After the fitting, our skilled tailors make the final adjustments and perfect every detail of your garment. Once completed, you can either pick it up in-store or have it delivered to your door.</p>
+    </div>
+  </div>
+    </div>
+<!-- ///////////////////////// -->
+<!-- Top Section -->
+  <section class="craft-section">
+    <!-- Left Content -->
+    <div class="craft-left">
+      <span>03 Our Expertise</span>
+      <h2>Where Quality Meets Craftsmanship.</h2>
+      <!-- Decorative line with scissors -->
+      <div class="decor-line">
+        <img src="https://img.icons8.com/ios-filled/50/000000/scissors.png" alt="Scissors">
+      </div>
+
+      <div class="craft-feature">
+        <img src="https://img.icons8.com/ios-filled/50/1e3a8a/sewing-machine.png" alt="Tailoring">
+        <div>
+          <h3>Bespoke Tailoring</h3>
+          <p>Each garment is custom-made to your exact measurements and specifications, ensuring a perfect fit and unparalleled comfort.</p>
+        </div>
+      </div>
+
+      <div class="craft-feature">
+        <img src="https://img.icons8.com/ios-filled/50/1e3a8a/design.png" alt="Designs">
+        <div>
+          <h3>Exclusive Designs</h3>
+          <p>Our atelier offers exclusive design options, allowing you to select from a range of unique patterns, styles, and embellishments.</p>
+        </div>
+      </div>
+
+      <div class="craft-feature">
+        <img src="https://img.icons8.com/ios-filled/50/1e3a8a/checked--v1.png" alt="Service">
+        <div>
+          <h3>Comprehensive Service</h3>
+          <p>From the initial consultation to final adjustments, we provide a seamless and luxurious tailoring experience.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="craft-right">
+      <img src="./img/669f5cd5658888857905fc55_optimized_1202_c1202x1080-0x0.webp" alt="Craftsmanship Image">
+    </div>
+  </section>
+
+  <!-- Bottom Banner -->
+  <div class="craft-banner">
+    <div class="banner-text">
+      <h2>Transform Your Wardrobe.</h2>
+      <p>At Style By Nana_, we bring your fashion vision to life with impeccable craftsmanship and personalized service.</p>
+    </div>
+    <a href="contact.html" class="banner-btn">Contact Us</a>
+  </div>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////////////// -->
+   <div id="main-cat">
+   <div class="categories-section">
+    <span class="sub-text">04 Categories</span>
+    <h2>Categories of Clothing for Tailoring.</h2>
+
+    <div class="categories-content">
+      <!-- Left Image -->
+      <img src="./img/paint.webp" alt="Tailoring">
+
+      <!-- Right Categories -->
+      <div class="categories-grid">
+        
+        <div class="category-card">
+          <h3>Formal Wear</h3>
+          <p>Clothing for spectacular events</p>
+          <ul>
+            <li>Ankara</li>
+            <li>Gele</li>
+            <li>Iro and Buba</li>
+          </ul>
+        </div>
+
+        <div class="category-card">
+          <h3>Casual Wear</h3>
+          <p>Clothing you'll wear every day</p>
+          <ul>
+            <li>Skirts and dresses</li>
+            <li>Trousers</li>
+            <li>Shirts, blouses</li>
+          </ul>
+        </div>
+
+        <div class="category-card">
+          <h3>Outerwear</h3>
+          <p>Outfits that keep you warm</p>
+          <ul>
+            <li>Coats</li>
+            <li>Puffers</li>
+            <li>Vests and blazers</li>
+          </ul>
+        </div>
+
+        <div class="category-card">
+          <h3>Special Occasion Wear</h3>
+          <p>Clothing for your special days</p>
+          <ul>
+            <li>Eid al-Adha</li>
+            <li>Easter</li>
+            <li>Christmas</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+     </div>
+   
+     <!-- ////////////////////////////////////////////////////////////////////////// -->
+       <div class="fabrics-section">
+    <span class="sub-text">05 FABRICS</span>
+    <h2>Uncompromised Quality, Unmatched Style.</h2>
+
+    <div class="fabrics-wrapper">
+      <!-- Left Image -->
+      <div class="fabric-image">
+        <img src="./img/669f5dc1a192948ef0286147_optimized_1396.webp" alt="Denim Fabric">
+      </div>
+
+      <!-- Right Image -->
+      <div class="fabric-image">
+        <img src="./img/669f5d8a4fb0ec02ee6634bd_optimized_930.webp" alt="Yarn Basket">
+      </div>
+
+      <!-- Center Card -->
+      <div class="fabric-card">
+        <h3>Our Fabrics Include:</h3>
+        <ul>
+          <li>Aso Oke</li>
+          <li>Lace</li>
+          <li>Ankara</li>
+          <li>Adire</li>
+          <li>Cotton</li>
+          <li>Chiffon</li>
+          <li>Silk</li>
+          <li>VelVet</li>
+        </ul>
+        <div class="fabric-icons">
+          <i class="fa-solid fa-soap"></i>
+          <i class="fa-solid fa-temperature-high"></i>
+          <i class="fa-solid fa-iron"></i>
+          <i class="fa-solid fa-shirt"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- //////////////////////////////////////////////////////// -->
+<div class="contain">
+    <!-- IMAGE (will go on top on mobile) -->
+    <div class="image-side">
+      <img src="img/669f5f25a192948ef02864a3_optimized_1396_c1396x930-0x0.webp" alt="Tailoring">
+    </div>
+
+    <!-- TEXT -->
+    <div class="content">
+      <h2>Elevate Your Wardrobe<br> With Expert Tailoring.</h2>
+
+      <details>
+        <summary>Fabric Choices</summary>
+        <p><strong>Luxury Fabrics:</strong> Choose from a wide selection of premium materials including wool, silk, cotton, linen, cashmere, and more.</p>
+        <p><strong>Color Variety:</strong> From classic neutrals to vibrant hues, we offer a diverse palette to match any occasion.</p>
+        <p><strong>Patterns and Textures:</strong> Explore a range of patterns such as stripes, plaids, checks, and textures to add character to your garment.</p>
+      </details>
+
+      <details>
+        <summary>Design Elements</summary>
+        <p>Customize collars, cuffs, lapels, and more for a truly personalized look.</p>
+      </details>
+
+      <details>
+        <summary>Fit and Style</summary>
+        <p>Tailored fits designed to enhance your shape, ensuring comfort and elegance.</p>
+      </details>
+
+      <details>
+        <summary>Personalized Touches</summary>
+        <p>Add initials, monograms, or unique detailing to make your wardrobe truly yours.</p>
+      </details>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+<!-- /////////////////////////////////////////////////////////// -->
+ <div class="cta-section">
+    <div class="cta-card">
+      <span>CTA</span>
+      <h2>The Luxury of <br> Custom Tailoring.</h2>
+      <p>
+        Elevate your wardrobe with timeless pieces designed just for you. 
+        Welcome to a world where every detail is tailored to perfection, 
+        welcome to All Fit Atelier.
+      </p>
+      <a href="contact.html" class="btn">Book an Appointment</a>
+    </div>
+  </div>
+
+  <!-- ////////////////////////////////////////////////////////////// -->
+   <footer>
+    <!-- Top Icons Section -->
+    <div class="footer-top">
+      <div class="feature">
+        <i class="fas fa-tshirt"></i>
+        <h4>Bespoke Outfits</h4>
+        <p>Unique designs and patterns</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-cut"></i>
+        <h4>Fashion Specialists</h4>
+        <p>We design, advise, and create</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-leaf"></i>
+        <h4>Organic Materials</h4>
+        <p>We work with the best fabrics</p>
+      </div>
+    </div>
+
+    <!-- Main Footer -->
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="./img/logo_white.png" alt="Logo">
+        <h3>Style By Nana_</h3>
+        <p>
+          Welcome to Style By Nana_, where bespoke tailoring meets craftsmanship. 
+          We create custom outfits, make alterations, and sell ready-made clothing.
+        </p>
+        <div class="social-icons">
+          <a href="index.html"><i class="fab fa-twitter"></i></a>
+          <a href="index.html"><i class="fab fa-facebook"></i></a>
+          <a href="index.html"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Our Works</a></li>
+          <li><a href="contact.html">Contacts</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="index.html">Alterations</a></li>
+          <li><a href="index.html">Design</a></li>
+          <li><a href="index.html">Repairs</a></li>
+          <li><a href="index.html">Reweaving</a></li>
+          <li><a href="index.html">Custom</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      © Created By Tobiloba | All Rights Reserved
+    </div>
+  </footer>
+  </body>
+   <script src="index.js"></script>
+  </body>
+</html>
+
+</html>
